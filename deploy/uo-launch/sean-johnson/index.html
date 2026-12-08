@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+<template id="__bundler_thumbnail"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><rect width="400" height="400" fill="#0031FF"></rect><text x="200" y="192" font-family="Helvetica,Arial,sans-serif" font-size="104" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="-4">UO</text><text x="200" y="268" font-family="ui-monospace,monospace" font-size="46" font-weight="500" fill="rgba(255,255,255,0.72)" text-anchor="middle" letter-spacing="5">LAUNCH</text></svg></template>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#F4F5F7;font-family:'Archivo',Helvetica,Arial,sans-serif;color:#0B0C10;-webkit-font-smoothing:antialiased;text-wrap:pretty}
+  a{color:#0031FF;text-decoration:none}
+  a:hover{color:#0022BE;text-decoration:underline}
+  ::selection{background:#0031FF;color:#FFFFFF}
+</style>
+</helmet>
+
+<div style="min-height:100vh;background:#F4F5F7">
+  <header style="background:#0B0C10;color:#FFFFFF;padding:34px 0 30px">
+    <div style="width:100%;max-width:940px;margin:0 auto;padding:0 32px">
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap">
+        <img src="assets/uo-logo.png" alt="Unorthodox" style="height:19px;width:auto;display:block">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,255,255,0.44)">Launch Package &nbsp;/&nbsp; UO Systems</div>
+      </div>
+
+      <sc-if value="{{ page1 }}" hint-placeholder-val="{{ true }}">
+        <div>
+          <div style="height:46px"></div>
+          <div style="display:flex;align-items:center;gap:10px;margin-bottom:22px">
+            <span style="width:7px;height:7px;border-radius:99px;background:#0031FF;display:block"></span>
+            <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:#FFFFFF">Sean Johnson</span>
+          </div>
+
+          <sc-if value="{{ managed }}" hint-placeholder-val="{{ true }}">
+            <h1 style="margin:0;font-size:54px;line-height:1.03;font-weight:700;letter-spacing:-0.035em;max-width:18ch">We're all set to launch your campaign.</h1>
+            <p style="margin:24px 0 0;font-size:19px;line-height:1.55;color:rgba(255,255,255,0.72);max-width:56ch">Your system is built, tested and live. We built and launched your campaigns, and we’re in the ad account with you for the next four weeks. Everything we made for you is indexed on this page, along with the training to run it and what happens week by week.</p>
+          </sc-if>
+          <sc-if value="{{ selfRun }}" hint-placeholder-val="{{ false }}">
+            <h1 style="margin:0;font-size:54px;line-height:1.03;font-weight:700;letter-spacing:-0.035em;max-width:18ch">You're all set to launch your campaign.</h1>
+            <p style="margin:24px 0 0;font-size:19px;line-height:1.55;color:rgba(255,255,255,0.72);max-width:56ch">Your system is built, tested and ready. Everything we made for you is indexed on this page, along with the training to run it and what happens across the next four weeks. The ad account stays in your hands, and we sit behind you on tracking and reporting.</p>
+          </sc-if>
+
+          <p style="margin:16px 0 0;font-size:16px;line-height:1.6;color:rgba(255,255,255,0.55);max-width:56ch">Work through the checklist below. Your progress saves as you go, and a note in Slack as you tick things off keeps us moving.</p>
+
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1px;background:rgba(255,255,255,0.12);margin-top:44px;border-radius:2px;overflow:hidden">
+            <div style="background:#0B0C10;padding:20px 22px 22px">
+              <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-bottom:10px">Status</div>
+              <sc-if value="{{ managed }}" hint-placeholder-val="{{ true }}">
+                <div style="font-size:16px;font-weight:500;line-height:1.35">Live — campaigns delivering</div>
+              </sc-if>
+              <sc-if value="{{ selfRun }}" hint-placeholder-val="{{ false }}">
+                <div style="font-size:16px;font-weight:500;line-height:1.35">Ready — live when you switch on</div>
+              </sc-if>
+            </div>
+            <div style="background:#0B0C10;padding:20px 22px 22px">
+              <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-bottom:10px">Your system</div>
+              <div style="font-size:16px;font-weight:500;line-height:1.35">Built inside your own GoHighLevel account</div>
+            </div>
+            <div style="background:#0B0C10;padding:20px 22px 22px">
+              <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-bottom:10px">Support window</div>
+              <div style="font-size:16px;font-weight:500;line-height:1.35">Four weeks of tracking, reporting and optimisation</div>
+            </div>
+            <div style="background:#0B0C10;padding:20px 22px 22px">
+              <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-bottom:10px">Your report</div>
+              <div style="font-size:16px;font-weight:500;line-height:1.35">Every Wednesday in your Slack channel</div>
+            </div>
+          </div>
+          <div style="height:14px"></div>
+        </div>
+      </sc-if>
+    </div>
+  </header>
+
+  <div style="position:sticky;top:0;z-index:40;background:rgba(244,245,247,0.92);backdrop-filter:blur(12px);border-bottom:1px solid rgba(11,12,16,0.09)">
+    <div style="width:100%;max-width:940px;margin:0 auto;padding:14px 32px;display:flex;align-items:center;gap:20px">
+      <div style="display:flex;gap:6px;flex:none" role="tablist" aria-label="Launch package pages">
+        <button type="button" onClick="{{ goPage.p1 }}" aria-label="Page 1: what's live" style="{{ tab.t1 }}">1</button>
+        <button type="button" onClick="{{ goPage.p2 }}" aria-label="Page 2: running the system" style="{{ tab.t2 }}">2</button>
+        <button type="button" onClick="{{ goPage.p3 }}" aria-label="Page 3: what happens next" style="{{ tab.t3 }}">3</button>
+      </div>
+      <div style="flex:1;height:5px;border-radius:99px;background:rgba(11,12,16,0.10);overflow:hidden">
+        <div style="{{ barStyle }}"></div>
+      </div>
+      <div style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;color:#0031FF;white-space:nowrap;min-width:96px;text-align:right">{{ progressLabel }}</div>
+    </div>
+  </div>
+
+  <main style="width:100%;max-width:940px;margin:0 auto;padding:64px 32px 40px">
+
+    <sc-if value="{{ page1 }}" hint-placeholder-val="{{ true }}">
+      <div style="display:flex;flex-direction:column;gap:76px">
+
+        <section>
+          <h2 style="margin:0;font-size:34px;font-weight:700;letter-spacing:-0.03em;line-height:1.1">What's live</h2>
+          <p style="margin:16px 0 40px;font-size:17px;line-height:1.6;color:rgba(11,12,16,0.62);max-width:62ch">Every asset we built, with the link to it. Bookmark this page, it stays the index. Anything here can be found again in your Slack channel, but this is the shorter route.</p>
+
+          <div style="display:flex;flex-direction:column;gap:48px">
+
+            <div style="background:#0B0C10;color:#FFFFFF;border-radius:4px;padding:30px 32px 32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px;align-items:end">
+              <div>
+                <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,255,255,0.44);margin-bottom:14px">The foundation</div>
+                <h3 style="margin:0 0 12px;font-size:26px;font-weight:700;letter-spacing:-0.025em;line-height:1.15">Your offer blueprint</h3>
+                <p style="margin:0;font-size:15px;line-height:1.6;color:rgba(255,255,255,0.66);max-width:52ch">Market, mechanism, offer, promise, proof, objections and the core angle. Every page, script and ad below was built from this document, so it's the one to come back to whenever you're writing anything new or judging whether a change fits.</p>
+              </div>
+              <div style="display:flex;justify-content:flex-end">
+                <a href="https://docs.google.com/document/d/1m6JNNDKGlX-wSCcmarJTEIIUtlvVs3RyzN7XlAArH20/edit" target="_blank" rel="noopener" style="font-size:15px;font-weight:500;padding:14px 24px;border-radius:3px;background:#FFFFFF;color:#0031FF;text-decoration:none;white-space:nowrap" style-hover="text-decoration:none">Open the blueprint ↗</a>
+              </div>
+            </div>
+
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;align-items:start">
+
+              <div style="background:#FFFFFF;border:1px solid rgba(11,12,16,0.09);border-radius:4px;overflow:hidden">
+                <div style="padding:16px 24px;border-bottom:1px solid rgba(11,12,16,0.09);background:#FBFBFC">
+                  <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.13em;text-transform:uppercase;color:rgba(11,12,16,0.5)">Funnel and pages</span>
+                </div>
+                <div style="display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:16px 24px">
+                  <span style="font-size:15px;font-weight:500">VSL page</span>
+                  <a href="https://go.mesa.consulting/direct" target="_blank" rel="noopener" style="font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap">Open ↗</a>
+                </div>
+                <div style="display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:16px 24px;border-top:1px solid rgba(11,12,16,0.09)">
+                  <span style="font-size:15px;font-weight:500">Booking page</span>
+                  <a href="https://go.mesa.consulting/bookacall" target="_blank" rel="noopener" style="font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap">Open ↗</a>
+                </div>
+                <div style="display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:16px 24px;border-top:1px solid rgba(11,12,16,0.09)">
+                  <span style="font-size:15px;font-weight:500">Confirmation page</span>
+                  <a href="https://go.mesa.consulting/confirmed" target="_blank" rel="noopener" style="font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap">Open ↗</a>
+                </div>
+              </div>
+
+              <div style="background:#FFFFFF;border:1px solid rgba(11,12,16,0.09);border-radius:4px;overflow:hidden">
+                <div style="padding:16px 24px;border-bottom:1px solid rgba(11,12,16,0.09);background:#FBFBFC">
+                  <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.13em;text-transform:uppercase;color:rgba(11,12,16,0.5)">Video and creative</span>
+                </div>
+                <div style="display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:16px 24px">
+                  <span style="font-size:15px;font-weight:500">Edited VSL</span>
+                  <a href="https://drive.google.com/drive/folders/1dI00NbiO8pgAdwZRNLW0kljnXcda2hPR" target="_blank" rel="noopener" style="font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap">Open ↗</a>
+                </div>
+                <div style="display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:16px 24px;border-top:1px solid rgba(11,12,16,0.09)">
+                  <span style="font-size:15px;font-weight:500">Video ads, cut for Meta</span>
+                  <a href="https://drive.google.com/drive/folders/12_XK8ce6hxrmf0EfcpCSiRSisQzRkdlX" target="_blank" rel="noopener" style="font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap">Open ↗</a>
+                </div>
+                <div style="display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:16px 24px;border-top:1px solid rgba(11,12,16,0.09)">
+                  <span style="font-size:15px;font-weight:500">Breakout videos</span>
+                  <a href="https://drive.google.com/drive/folders/1cKHZEAH6BeBoYIdWVYK3dZIw9W8_4RKU" target="_blank" rel="noopener" style="font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap">Open ↗</a>
+                </div>
+                <div style="display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:16px 24px;border-top:1px solid rgba(11,12,16,0.09)">
+                  <span style="font-size:15px;font-weight:500">Thank you page video</span>
+                  <a href="https://drive.google.com/drive/folders/1KVTCUF3gO5Wos8BcGRGvEgNlANqUhLYl" target="_blank" rel="noopener" style="font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap">Open ↗</a>
+                </div>
+                <div style="display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:16px 24px;border-top:1px solid rgba(11,12,16,0.09)">
+                  <span style="font-size:15px;font-weight:500">Static images</span>
+                  <a href="https://drive.google.com/drive/folders/1962WYQDE-H5Aj_WqGLgoVz4MGTV2Se0D" target="_blank" rel="noopener" style="font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap">Open ↗</a>
+                </div>
+              </div>
+
+              <div style="background:#FFFFFF;border:1px solid rgba(11,12,16,0.09);border-radius:4px;overflow:hidden">
+                <div style="padding:16px 24px;border-bottom:1px solid rgba(11,12,16,0.09);background:#FBFBFC">
+                  <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.13em;text-transform:uppercase;color:rgba(11,12,16,0.5)">Scripts</span>
+                </div>
+                <div style="display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:16px 24px">
+                  <span style="font-size:15px;font-weight:500">VSL script</span>
+                  <a href="https://docs.google.com/document/d/1VnJaWUzdGQD8qt7KzhAVcNst-paMvvyjqveeeGePITg/edit" target="_blank" rel="noopener" style="font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap">Open ↗</a>
+                </div>
+                <div style="display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:16px 24px;border-top:1px solid rgba(11,12,16,0.09)">
+                  <span style="font-size:15px;font-weight:500">Ad script</span>
+                  <a href="https://docs.google.com/document/d/1c0mmgM-sH0C3lZ1hSa7e3HuWzgTnqiDAhWUYs7Tmc4s/edit" target="_blank" rel="noopener" style="font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap">Open ↗</a>
+                </div>
+                <div style="display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:16px 24px;border-top:1px solid rgba(11,12,16,0.09)">
+                  <span style="font-size:15px;font-weight:500">Breakout script</span>
+                  <a href="https://docs.google.com/document/d/1y7rhdhQyk-M4dfNtIRBykZKFTPwWI-rYNXyTmV4hSFs/edit" target="_blank" rel="noopener" style="font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap">Open ↗</a>
+                </div>
+                <div style="display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:16px 24px;border-top:1px solid rgba(11,12,16,0.09)">
+                  <span style="font-size:15px;font-weight:500">Thank you page script</span>
+                  <a href="https://docs.google.com/document/d/1CCdKPwBm9rKd8raZAnoBi91RcxJKuSHzT_EupxKGb7s/edit" target="_blank" rel="noopener" style="font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap">Open ↗</a>
+                </div>
+                <div style="display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:16px 24px;border-top:1px solid rgba(11,12,16,0.09)">
+                  <span style="font-size:15px;font-weight:500">Qualifying questions</span>
+                  <a href="https://docs.google.com/document/d/1ojWlKl1vEraLChR6koV6ckJ4QUy_G8YBatgYRa65feI/edit" target="_blank" rel="noopener" style="font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap">Open ↗</a>
+                </div>
+                <div style="display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:16px 24px;border-top:1px solid rgba(11,12,16,0.09)">
+                  <span style="font-size:15px;font-weight:500">Funnel copy</span>
+                  <a href="https://docs.google.com/document/d/1sj-_luYuhn8-krDdGWnQgPVIGHlGSkIHPPS4BX4mK1k/edit" target="_blank" rel="noopener" style="font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap">Open ↗</a>
+                </div>
+              </div>
+
+            </div>
+
+            <div>
+              <div style="display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding-bottom:13px;margin-bottom:20px;border-bottom:1px solid rgba(11,12,16,0.16)">
+                <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.13em;text-transform:uppercase;color:rgba(11,12,16,0.5)">Email and follow-up</span>
+                <a href="https://drive.google.com/drive/folders/110xNrZn3iCnVY32_DXLcsHiVQbWAB-NL" target="_blank" rel="noopener" style="font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap">Open the email copy ↗</a>
+              </div>
+              <div style="background:#FFFFFF;border:1px solid rgba(11,12,16,0.09);border-radius:4px;overflow:hidden">
+                <div style="display:flex;gap:20px;align-items:flex-start;padding:18px 24px">
+                  <div style="flex:none;width:26px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#0031FF;padding-top:2px">01</div>
+                  <div style="flex:1;min-width:0">
+                    <div style="font-size:15px;font-weight:600;margin-bottom:4px">Opt-in</div>
+                    <p style="margin:0;font-size:14px;line-height:1.6;color:rgba(11,12,16,0.58)">Fires the moment a lead opts in, confirming who you are and what happens next.</p>
+                  </div>
+                </div>
+                <div style="display:flex;gap:20px;align-items:flex-start;padding:18px 24px;border-top:1px solid rgba(11,12,16,0.09)">
+                  <div style="flex:none;width:26px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#0031FF;padding-top:2px">02</div>
+                  <div style="flex:1;min-width:0">
+                    <div style="font-size:15px;font-weight:600;margin-bottom:4px">Application complete</div>
+                    <p style="margin:0;font-size:14px;line-height:1.6;color:rgba(11,12,16,0.58)">Sent once the application is submitted, so a qualified lead knows they’re through and what to expect.</p>
+                  </div>
+                </div>
+                <div style="display:flex;gap:20px;align-items:flex-start;padding:18px 24px;border-top:1px solid rgba(11,12,16,0.09)">
+                  <div style="flex:none;width:26px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#0031FF;padding-top:2px">03</div>
+                  <div style="flex:1;min-width:0">
+                    <div style="font-size:15px;font-weight:600;margin-bottom:4px">No-show</div>
+                    <p style="margin:0;font-size:14px;line-height:1.6;color:rgba(11,12,16,0.58)">Recovers a missed call and pushes for a rebook rather than letting the lead go quiet.</p>
+                  </div>
+                </div>
+                <div style="display:flex;gap:20px;align-items:flex-start;padding:18px 24px;border-top:1px solid rgba(11,12,16,0.09)">
+                  <div style="flex:none;width:26px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#0031FF;padding-top:2px">04</div>
+                  <div style="flex:1;min-width:0">
+                    <div style="font-size:15px;font-weight:600;margin-bottom:4px">Post-call</div>
+                    <p style="margin:0;font-size:14px;line-height:1.6;color:rgba(11,12,16,0.58)">Goes out after the call to keep the next step moving, whether that’s a decision, a follow-up or a rebook.</p>
+                  </div>
+                </div>
+                <div style="display:flex;gap:20px;align-items:flex-start;padding:18px 24px;border-top:1px solid rgba(11,12,16,0.09)">
+                  <div style="flex:none;width:26px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#0031FF;padding-top:2px">05</div>
+                  <div style="flex:1;min-width:0">
+                    <div style="font-size:15px;font-weight:600;margin-bottom:4px">Post-booking reminder sequence</div>
+                    <p style="margin:0;font-size:14px;line-height:1.6;color:rgba(11,12,16,0.58)">Email and SMS reminders timed ahead of the call. This is the sequence that protects your show rate, so leave the timings alone unless we’ve talked about it.</p>
+                  </div>
+                </div>
+                <div style="display:flex;gap:20px;align-items:flex-start;padding:18px 24px;border-top:1px solid rgba(11,12,16,0.09);background:#FBFBFC">
+                  <div style="flex:none;width:26px;font-family:'JetBrains Mono',monospace;font-size:12px;color:rgba(11,12,16,0.42);padding-top:2px">06</div>
+                  <div style="flex:1;min-width:0">
+                    <div style="display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:4px">
+                      <span style="font-size:15px;font-weight:600">Re-engagement campaign</span>
+                      <span style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:rgba(11,12,16,0.42)">On request</span>
+                    </div>
+                    <p style="margin:0;font-size:14px;line-height:1.6;color:rgba(11,12,16,0.58)">Built only if you send us a leads list to work from. If you have old leads or a dormant list, drop it in Slack and we’ll write the campaign against it.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div style="background:#FFFFFF;border:1px solid rgba(11,12,16,0.09);border-radius:4px;overflow:hidden;margin-top:48px">
+            <div style="padding:16px 24px;border-bottom:1px solid rgba(11,12,16,0.09);background:#FBFBFC">
+              <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.13em;text-transform:uppercase;color:rgba(11,12,16,0.5)">CRM, tracking and reporting</span>
+            </div>
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(360px,1fr));gap:1px;background:rgba(11,12,16,0.09)">
+              <div style="background:#FFFFFF;padding:22px 24px 24px">
+                <div style="display:flex;justify-content:space-between;gap:16px;align-items:baseline;margin-bottom:8px">
+                  <span style="font-size:15px;font-weight:600">Your GHL account</span>
+                  <span style="font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap;color:rgba(11,12,16,0.42)">Link to follow</span>
+                </div>
+                <p style="margin:0;font-size:14px;line-height:1.6;color:rgba(11,12,16,0.58)">Leads, bookings, pipeline and history in one place. It's yours, we built inside it.</p>
+              </div>
+              <div style="background:#FFFFFF;padding:22px 24px 24px">
+                <div style="display:flex;justify-content:space-between;gap:16px;align-items:baseline;margin-bottom:8px">
+                  <span style="font-size:15px;font-weight:600">Pixel and CAPI</span>
+                  <span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#0031FF;white-space:nowrap">Verified</span>
+                </div>
+                <p style="margin:0;font-size:14px;line-height:1.6;color:rgba(11,12,16,0.58)">Tested with a live lead pushed from ad click through to your pipeline before launch.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2 style="margin:0;font-size:34px;font-weight:700;letter-spacing:-0.03em;line-height:1.1">Your launch checklist</h2>
+          <p style="margin:16px 0 30px;font-size:17px;line-height:1.6;color:rgba(11,12,16,0.62);max-width:62ch">Seven things, all yours, most of them under five minutes. They're the difference between a system that's switched on and a system that's earning.</p>
+
+          <div style="background:#FFFFFF;border:1px solid rgba(11,12,16,0.09);border-radius:4px;overflow:hidden">
+            <div style="padding:18px 26px;border-bottom:1px solid rgba(11,12,16,0.09);background:#FBFBFC;display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap">
+              <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.13em;text-transform:uppercase;color:rgba(11,12,16,0.5)">Week one — yours to clear</span>
+              <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.06em;color:#0031FF">{{ progressLabel }}</span>
+            </div>
+
+            <button type="button" onClick="{{ toggle.a1 }}" style="{{ row.a1 }}">
+              <span style="{{ box.a1 }}"><sc-if value="{{ done.a1 }}" hint-placeholder-val="{{ false }}"><span style="color:#FFFFFF;font-size:13px;font-weight:700;line-height:1">✓</span></sc-if></span>
+              <span style="flex:1;min-width:0">
+                <span style="display:block;font-size:16px;font-weight:600;margin-bottom:5px">Confirm your first ad spend has gone through</span>
+                <span style="display:block;font-size:14px;line-height:1.6;color:rgba(11,12,16,0.58)">Check billing is live and the daily budget reads what we agreed. Post a screenshot in Slack and we'll confirm delivery from our side.</span>
+              </span>
+            </button>
+
+            <button type="button" onClick="{{ toggle.a2 }}" style="{{ row.a2 }}">
+              <span style="{{ box.a2 }}"><sc-if value="{{ done.a2 }}" hint-placeholder-val="{{ false }}"><span style="color:#FFFFFF;font-size:13px;font-weight:700;line-height:1">✓</span></sc-if></span>
+              <span style="flex:1;min-width:0">
+                <span style="display:block;font-size:16px;font-weight:600;margin-bottom:5px">Turn on lead notifications on your phone</span>
+                <span style="display:block;font-size:14px;line-height:1.6;color:rgba(11,12,16,0.58)">Install the GHL mobile app and allow push. Every new lead alerts you the second it lands, which is what makes the next item possible.</span>
+              </span>
+            </button>
+
+            <button type="button" onClick="{{ toggle.a3 }}" style="{{ row.a3 }}">
+              <span style="{{ box.a3 }}"><sc-if value="{{ done.a3 }}" hint-placeholder-val="{{ false }}"><span style="color:#FFFFFF;font-size:13px;font-weight:700;line-height:1">✓</span></sc-if></span>
+              <span style="flex:1;min-width:0">
+                <span style="display:block;font-size:16px;font-weight:600;margin-bottom:5px">Decide who calls leads, and within five minutes</span>
+                <span style="display:block;font-size:14px;line-height:1.6;color:rgba(11,12,16,0.58)">Name the person and tell them today. A lead contacted in five minutes converts several times better than one contacted the next day.</span>
+              </span>
+            </button>
+
+            <button type="button" onClick="{{ toggle.a4 }}" style="{{ row.a4 }}">
+              <span style="{{ box.a4 }}"><sc-if value="{{ done.a4 }}" hint-placeholder-val="{{ false }}"><span style="color:#FFFFFF;font-size:13px;font-weight:700;line-height:1">✓</span></sc-if></span>
+              <span style="flex:1;min-width:0">
+                <span style="display:block;font-size:16px;font-weight:600;margin-bottom:5px">Block calendar time for booked calls</span>
+                <span style="display:block;font-size:14px;line-height:1.6;color:rgba(11,12,16,0.58)">Protect the slots before the leads arrive. Booked calls only count as revenue if someone takes them.</span>
+              </span>
+            </button>
+
+            <button type="button" onClick="{{ toggle.a5 }}" style="{{ row.a5 }}">
+              <span style="{{ box.a5 }}"><sc-if value="{{ done.a5 }}" hint-placeholder-val="{{ false }}"><span style="color:#FFFFFF;font-size:13px;font-weight:700;line-height:1">✓</span></sc-if></span>
+              <span style="flex:1;min-width:0">
+                <span style="display:block;font-size:16px;font-weight:600;margin-bottom:5px">Watch the core training lessons</span>
+                <span style="display:block;font-size:14px;line-height:1.6;color:rgba(11,12,16,0.58)">Funnel, automations, managing contacts, appointments and pipelines. All linked on page two of this pack.</span>
+              </span>
+            </button>
+
+            <button type="button" onClick="{{ toggle.a6 }}" style="{{ row.a6 }}">
+              <span style="{{ box.a6 }}"><sc-if value="{{ done.a6 }}" hint-placeholder-val="{{ false }}"><span style="color:#FFFFFF;font-size:13px;font-weight:700;line-height:1">✓</span></sc-if></span>
+              <span style="flex:1;min-width:0">
+                <span style="display:block;font-size:16px;font-weight:600;margin-bottom:5px">Commit to the daily spend for the full test window</span>
+                <span style="display:block;font-size:14px;line-height:1.6;color:rgba(11,12,16,0.58)">Cutting or pausing mid-test resets learning and gives us data we can't act on. If the number needs to change, say so in Slack first.</span>
+              </span>
+            </button>
+
+            <button type="button" onClick="{{ toggle.a7 }}" style="{{ row.a7 }}">
+              <span style="{{ box.a7 }}"><sc-if value="{{ done.a7 }}" hint-placeholder-val="{{ false }}"><span style="color:#FFFFFF;font-size:13px;font-weight:700;line-height:1">✓</span></sc-if></span>
+              <span style="flex:1;min-width:0">
+                <span style="display:block;font-size:16px;font-weight:600;margin-bottom:5px">Put the Wednesday report in your diary</span>
+                <span style="display:block;font-size:14px;line-height:1.6;color:rgba(11,12,16,0.58)">It lands weekly with a numbered list of recommendations. Reading it and replying is the whole mechanism, so give it a slot.</span>
+              </span>
+            </button>
+          </div>
+        </section>
+
+        <section>
+          <h2 style="margin:0;font-size:34px;font-weight:700;letter-spacing:-0.03em;line-height:1.1">Sales call recordings</h2>
+          <p style="margin:16px 0 30px;font-size:17px;line-height:1.6;color:rgba(11,12,16,0.62);max-width:62ch">Record every sales call and share the links with us. Recordings show where calls stall, so we can tell you exactly what to change in the pitch, the follow-up and the funnel.</p>
+
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;align-items:start">
+            <div style="background:#0B0C10;color:#FFFFFF;border-radius:4px;padding:28px 28px 30px;display:flex;flex-direction:column;gap:16px">
+              <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.13em;text-transform:uppercase;color:rgba(255,255,255,0.5)">Recommended recorder</div>
+              <h3 style="margin:0;font-size:22px;font-weight:700;letter-spacing:-0.02em">Fathom</h3>
+              <p style="margin:0;font-size:15px;line-height:1.6;color:rgba(255,255,255,0.7)">Records, transcribes and summarises your Zoom, Google Meet and Teams calls automatically. Sign up through our link and your first month is free.</p>
+              <a href="https://fathom.video/invite/zvqoyw" target="_blank" rel="noopener" style="align-self:flex-start;font-size:15px;font-weight:500;padding:13px 22px;border-radius:3px;background:#0031FF;color:#FFFFFF;text-decoration:none" style-hover="background:#0022BE;text-decoration:none">Get Fathom, first month free ↗</a>
+            </div>
+
+            <div style="background:#FFFFFF;border:1px solid rgba(11,12,16,0.09);border-radius:4px;overflow:hidden">
+              <button type="button" onClick="{{ toggle.rec }}" style="{{ recRow }}">
+                <span style="{{ recBox }}"><sc-if value="{{ done.rec }}" hint-placeholder-val="{{ false }}"><span style="color:#FFFFFF;font-size:13px;font-weight:700;line-height:1">✓</span></sc-if></span>
+                <span style="flex:1;min-width:0">
+                  <span style="display:block;font-size:16px;font-weight:600;margin-bottom:5px">I'm recording my sales calls</span>
+                  <span style="display:block;font-size:14px;line-height:1.6;color:rgba(11,12,16,0.58)">Every booked call, from today on.</span>
+                </span>
+              </button>
+
+              <div style="padding:20px 26px 24px;border-top:1px solid rgba(11,12,16,0.09);display:flex;flex-direction:column;gap:12px">
+                <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.13em;text-transform:uppercase;color:rgba(11,12,16,0.42)">Your recording links</div>
+                <p style="margin:0;font-size:14px;line-height:1.6;color:rgba(11,12,16,0.62)">Set each recording to <strong style="font-weight:600;color:#0B0C10">anyone with the link can view</strong> before you paste it here, or we won't be able to open it.</p>
+                <sc-for list="{{ calls }}" as="c" hint-placeholder-count="1">
+                  <div style="display:flex;gap:8px;align-items:center">
+                    <input type="url" placeholder="https://fathom.video/share/…" value="{{ c.url }}" onChange="{{ c.onChange }}" style="flex:1;min-width:0;font-family:'JetBrains Mono',monospace;font-size:13px;padding:12px 14px;border:1px solid rgba(11,12,16,0.18);border-radius:3px;background:#FBFBFC;color:#0B0C10;outline:none" style-focus="border-color:#0031FF;background:#FFFFFF">
+                    <button type="button" onClick="{{ c.onRemove }}" aria-label="Remove link" style="flex:none;width:40px;height:42px;border:1px solid rgba(11,12,16,0.14);border-radius:3px;background:#FFFFFF;color:rgba(11,12,16,0.5);cursor:pointer;font-size:14px" style-hover="color:#0B0C10;border-color:rgba(11,12,16,0.3)">✕</button>
+                  </div>
+                </sc-for>
+                <div style="display:flex;gap:10px;flex-wrap:wrap;padding-top:4px">
+                  <button type="button" onClick="{{ addCall }}" style="font-family:'Archivo',sans-serif;font-size:14px;font-weight:500;padding:11px 16px;border-radius:3px;border:1px solid rgba(11,12,16,0.18);background:#FFFFFF;color:#0B0C10;cursor:pointer" style-hover="border-color:#0B0C10">+ Add another link</button>
+                  <button type="button" onClick="{{ copyCalls }}" style="font-family:'Archivo',sans-serif;font-size:14px;font-weight:500;padding:11px 16px;border-radius:3px;border:0;background:#0031FF;color:#FFFFFF;cursor:pointer" style-hover="background:#0022BE">{{ copyLabel }}</button>
+                </div>
+                <p style="margin:0;font-size:13px;line-height:1.6;color:rgba(11,12,16,0.5)">Links save to this page automatically, so our team sees them as soon as you add them.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <div style="display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap;border-top:1px solid rgba(11,12,16,0.09);padding-top:28px">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.13em;text-transform:uppercase;color:rgba(11,12,16,0.5)">Page 1 of 3</div>
+          <button type="button" onClick="{{ goPage.p2 }}" style="font-family:'Archivo',sans-serif;font-size:15px;font-weight:500;padding:15px 26px;border-radius:3px;border:0;background:#0031FF;color:#FFFFFF;cursor:pointer" style-hover="background:#0022BE">How to run it →</button>
+        </div>
+      </div>
+    </sc-if>
+
+    <sc-if value="{{ page2 }}" hint-placeholder-val="{{ false }}">
+      <div style="display:flex;flex-direction:column;gap:76px">
+
+        <section style="border-top:2px solid #0B0C10;padding-top:34px">
+          <h2 style="margin:0;font-size:44px;font-weight:700;letter-spacing:-0.035em;line-height:1.05">Four things that stay yours</h2>
+          <p style="margin:18px 0 40px;font-size:17px;line-height:1.6;color:rgba(11,12,16,0.62);max-width:60ch">We built the system and we'll show you how to run it. These four decide whether it turns into revenue, and none of them are ours to do for you.</p>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:1px;background:rgba(11,12,16,0.09);border:1px solid rgba(11,12,16,0.09);border-radius:4px;overflow:hidden">
+            <div style="background:#FFFFFF;padding:26px 26px 30px">
+              <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.12em;color:#0031FF;margin-bottom:16px">01</div>
+              <h3 style="margin:0 0 10px;font-size:18px;font-weight:600;letter-spacing:-0.015em">Contact leads within five minutes</h3>
+              <p style="margin:0;font-size:15px;line-height:1.6;color:rgba(11,12,16,0.6)">This moves your conversion rate more than anything we can change in the funnel. Speed to lead is the single highest-leverage habit in the system.</p>
+            </div>
+            <div style="background:#FFFFFF;padding:26px 26px 30px">
+              <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.12em;color:#0031FF;margin-bottom:16px">02</div>
+              <h3 style="margin:0 0 10px;font-size:18px;font-weight:600;letter-spacing:-0.015em">Hold the ad budget</h3>
+              <p style="margin:0;font-size:15px;line-height:1.6;color:rgba(11,12,16,0.6)">Stick to the agreed daily spend through the test window. Cutting or pausing mid-test resets learning and gives us data we can't act on.</p>
+            </div>
+            <div style="background:#FFFFFF;padding:26px 26px 30px">
+              <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.12em;color:#0031FF;margin-bottom:16px">03</div>
+              <h3 style="margin:0 0 10px;font-size:18px;font-weight:600;letter-spacing:-0.015em">Show up to your calls</h3>
+              <p style="margin:0;font-size:15px;line-height:1.6;color:rgba(11,12,16,0.6)">Booked calls only count as revenue if someone takes them. Protect the time in your calendar before the leads start arriving.</p>
+            </div>
+            <div style="background:#FFFFFF;padding:26px 26px 30px">
+              <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.12em;color:#0031FF;margin-bottom:16px">04</div>
+              <h3 style="margin:0 0 10px;font-size:18px;font-weight:600;letter-spacing:-0.015em">Action the weekly recommendations</h3>
+              <p style="margin:0;font-size:15px;line-height:1.6;color:rgba(11,12,16,0.6)">You'll get a numbered list every week. Anything not actioned gets carried over and restated until it's closed. We'd rather repeat ourselves than let a fixable problem run for a month.</p>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2 style="margin:0;font-size:34px;font-weight:700;letter-spacing:-0.03em;line-height:1.1">Training</h2>
+          <p style="margin:16px 0 40px;font-size:17px;line-height:1.6;color:rgba(11,12,16,0.62);max-width:62ch">Seven short lessons on running the system as it was built for you, not generic tutorials. Watch the first three before your first week of leads. The other two are there when you need them.</p>
+
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(370px,1fr));gap:20px;align-items:start">
+          <div style="background:#FFFFFF;border:1px solid rgba(11,12,16,0.09);border-radius:4px;overflow:hidden">
+            <div style="padding:18px 26px;border-bottom:1px solid rgba(11,12,16,0.09);background:#FBFBFC;display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap">
+              <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.13em;text-transform:uppercase;color:rgba(11,12,16,0.5)">Watch first</span>
+              <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.06em;color:#0031FF">{{ trainingLabel }}</span>
+            </div>
+              <div style="{{ trow.t1 }}">
+                <button type="button" onClick="{{ toggle.t1 }}" aria-label="Mark Funnel as watched" style="{{ tbox.t1 }}"><sc-if value="{{ done.t1 }}" hint-placeholder-val="{{ false }}"><span style="color:#FFFFFF;font-size:12px;font-weight:700;line-height:1">✓</span></sc-if></button>
+                <div style="flex:1;min-width:0">
+                  <div style="display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:5px">
+                    <span style="font-size:16px;font-weight:600"><a href="https://onboard.unorthodoxsystems.com/lesson/funnel" target="_blank" rel="noopener">Funnel</a></span>
+                  </div>
+                  <p style="margin:0;font-size:14px;line-height:1.6;color:rgba(11,12,16,0.58)">Your pages as they were built, how a click becomes a lead, and what you can safely edit yourself.</p>
+                </div>
+              </div>
+              <div style="{{ trow.t2 }}">
+                <button type="button" onClick="{{ toggle.t2 }}" aria-label="Mark Automations as watched" style="{{ tbox.t2 }}"><sc-if value="{{ done.t2 }}" hint-placeholder-val="{{ false }}"><span style="color:#FFFFFF;font-size:12px;font-weight:700;line-height:1">✓</span></sc-if></button>
+                <div style="flex:1;min-width:0">
+                  <div style="display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:5px">
+                    <span style="font-size:16px;font-weight:600"><a href="https://onboard.unorthodoxsystems.com/lesson/automations" target="_blank" rel="noopener">Automations</a></span>
+                  </div>
+                  <p style="margin:0;font-size:14px;line-height:1.6;color:rgba(11,12,16,0.58)">What fires when a lead comes in, the reminder sequences behind your calendar, and where to check they ran.</p>
+                </div>
+              </div>
+              <div style="{{ trow.t3 }}">
+                <button type="button" onClick="{{ toggle.t3 }}" aria-label="Mark Managing contacts as watched" style="{{ tbox.t3 }}"><sc-if value="{{ done.t3 }}" hint-placeholder-val="{{ false }}"><span style="color:#FFFFFF;font-size:12px;font-weight:700;line-height:1">✓</span></sc-if></button>
+                <div style="flex:1;min-width:0">
+                  <div style="display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:5px">
+                    <span style="font-size:16px;font-weight:600"><a href="https://onboard.unorthodoxsystems.com/lesson/contacts" target="_blank" rel="noopener">Managing contacts</a></span>
+                  </div>
+                  <p style="margin:0;font-size:14px;line-height:1.6;color:rgba(11,12,16,0.58)">Working a lead through the pipeline stages, logging what happened on a call, and keeping the data clean enough to report on.</p>
+                </div>
+              </div>
+              <div style="{{ trow.t6 }}">
+                <button type="button" onClick="{{ toggle.t6 }}" aria-label="Mark Appointments as watched" style="{{ tbox.t6 }}"><sc-if value="{{ done.t6 }}" hint-placeholder-val="{{ false }}"><span style="color:#FFFFFF;font-size:12px;font-weight:700;line-height:1">✓</span></sc-if></button>
+                <div style="flex:1;min-width:0">
+                  <div style="display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:5px">
+                    <span style="font-size:16px;font-weight:600"><a href="https://onboard.unorthodoxsystems.com/lesson/appointments" target="_blank" rel="noopener">Appointments</a></span>
+                  </div>
+                  <p style="margin:0;font-size:14px;line-height:1.6;color:rgba(11,12,16,0.58)">How booked calls land in your calendar, rescheduling and cancellations, and where to see what’s coming up.</p>
+                </div>
+              </div>
+              <div style="{{ trow.t7 }}">
+                <button type="button" onClick="{{ toggle.t7 }}" aria-label="Mark Pipelines as watched" style="{{ tbox.t7 }}"><sc-if value="{{ done.t7 }}" hint-placeholder-val="{{ false }}"><span style="color:#FFFFFF;font-size:12px;font-weight:700;line-height:1">✓</span></sc-if></button>
+                <div style="flex:1;min-width:0">
+                  <div style="display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:5px">
+                    <span style="font-size:16px;font-weight:600"><a href="https://onboard.unorthodoxsystems.com/lesson/pipelines" target="_blank" rel="noopener">Pipelines</a></span>
+                  </div>
+                  <p style="margin:0;font-size:14px;line-height:1.6;color:rgba(11,12,16,0.58)">The stages a lead moves through from opt-in to closed, and how to move and filter deals to see where each one stands.</p>
+                </div>
+              </div>
+          </div>
+
+          <div style="background:#FFFFFF;border:1px solid rgba(11,12,16,0.09);border-radius:4px;overflow:hidden">
+            <div style="padding:18px 26px;border-bottom:1px solid rgba(11,12,16,0.09);background:#FBFBFC;display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap">
+              <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.13em;text-transform:uppercase;color:rgba(11,12,16,0.5)">When you need it</span>
+            </div>
+              <div style="{{ trow.t4 }}">
+                <button type="button" onClick="{{ toggle.t4 }}" aria-label="Mark AI agent walkthrough as watched" style="{{ tbox.t4 }}"><sc-if value="{{ done.t4 }}" hint-placeholder-val="{{ false }}"><span style="color:#FFFFFF;font-size:12px;font-weight:700;line-height:1">✓</span></sc-if></button>
+                <div style="flex:1;min-width:0">
+                  <div style="display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:5px">
+                    <span style="font-size:16px;font-weight:600"><a href="https://onboard.unorthodoxsystems.com/lesson/ai-agent" target="_blank" rel="noopener">AI agent walkthrough</a></span>
+                  </div>
+                  <p style="margin:0;font-size:14px;line-height:1.6;color:rgba(11,12,16,0.58)">What the agent handles on your behalf, how it hands a conversation back to you, and where to adjust it.</p>
+                </div>
+              </div>
+              <div style="{{ trow.t5 }}">
+                <button type="button" onClick="{{ toggle.t5 }}" aria-label="Mark Mobile app as watched" style="{{ tbox.t5 }}"><sc-if value="{{ done.t5 }}" hint-placeholder-val="{{ false }}"><span style="color:#FFFFFF;font-size:12px;font-weight:700;line-height:1">✓</span></sc-if></button>
+                <div style="flex:1;min-width:0">
+                  <div style="display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:5px">
+                    <span style="font-size:16px;font-weight:600"><a href="https://onboard.unorthodoxsystems.com/lesson/mobile-app" target="_blank" rel="noopener">Mobile app</a></span>
+                    <span style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:rgba(11,12,16,0.42)">Optional</span>
+                  </div>
+                  <p style="margin:0;font-size:14px;line-height:1.6;color:rgba(11,12,16,0.58)">Lead alerts and replies from your phone. Worth ten minutes if you want to hit five-minute speed to lead away from a desk.</p>
+                </div>
+              </div>
+            <div style="padding:20px 26px;border-top:1px solid rgba(11,12,16,0.09);background:#FBFBFC">
+              <p style="margin:0;font-size:14px;line-height:1.6;color:rgba(11,12,16,0.58)"><strong style="font-weight:600;color:#0B0C10">All seven lessons</strong> live in your onboarding portal, so you can come back to them any time. <a href="https://onboard.unorthodoxsystems.com" target="_blank" rel="noopener">Open the portal ↗</a></p>
+            </div>
+          </div>
+
+        </section>
+
+        <section>
+          <h2 style="margin:0;font-size:34px;font-weight:700;letter-spacing:-0.03em;line-height:1.1">The next four weeks</h2>
+          <p style="margin:16px 0 40px;font-size:17px;line-height:1.6;color:rgba(11,12,16,0.62);max-width:62ch">Launch is the start of the measuring, not the end of the work. For the next four weeks you get tracking, written reporting and optimisation on a fixed weekly rhythm, building toward a documented result at the end of it.</p>
+
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(370px,1fr));gap:20px;align-items:start">
+            <div style="background:#FFFFFF;border:1px solid rgba(11,12,16,0.09);border-radius:4px;overflow:hidden">
+              <div style="padding:18px 28px;border-bottom:1px solid rgba(11,12,16,0.09);background:#FBFBFC">
+                <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.13em;text-transform:uppercase;color:rgba(11,12,16,0.5)">Week by week</span>
+              </div>
+              <div style="display:flex;gap:24px;padding:22px 28px;align-items:flex-start">
+                <div style="flex:none;width:76px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#0031FF;padding-top:3px">72 hrs</div>
+                <div style="flex:1;min-width:0">
+                  <div style="font-size:16px;font-weight:600;margin-bottom:5px">Launch check</div>
+                  <p style="margin:0;font-size:14px;line-height:1.6;color:rgba(11,12,16,0.58)">A short green, amber or red note in Slack. Are ads delivering, is spend pacing, are leads landing in your CRM and is the pixel reporting. Fifteen minutes that saves a wasted week.</p>
+                </div>
+              </div>
+              <div style="display:flex;gap:24px;padding:22px 28px;align-items:flex-start;border-top:1px solid rgba(11,12,16,0.09)">
+                <div style="flex:none;width:76px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#0031FF;padding-top:3px">Week 1</div>
+                <div style="flex:1;min-width:0">
+                  <div style="font-size:16px;font-weight:600;margin-bottom:5px">First numbers, no conclusions</div>
+                  <p style="margin:0;font-size:14px;line-height:1.6;color:rgba(11,12,16,0.58)">Cost per lead moves around a lot in week one and that's expected. We watch delivery and lead quality, you work the leads fast, nobody panics at a single day's figure.</p>
+                </div>
+              </div>
+              <div style="display:flex;gap:24px;padding:22px 28px;align-items:flex-start;border-top:1px solid rgba(11,12,16,0.09)">
+                <div style="flex:none;width:76px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#0031FF;padding-top:3px">Week 2</div>
+                <div style="flex:1;min-width:0">
+                  <div style="font-size:16px;font-weight:600;margin-bottom:5px">First full audit</div>
+                  <p style="margin:0;font-size:14px;line-height:1.6;color:rgba(11,12,16,0.58)">Budget pacing, which angles are getting impressions, and attribution integrity. You get one of two answers in writing: a green light with what we're watching, or a numbered fix list with owners and dates.</p>
+                </div>
+              </div>
+              <div style="display:flex;gap:24px;padding:22px 28px;align-items:flex-start;border-top:1px solid rgba(11,12,16,0.09)">
+                <div style="flex:none;width:76px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#0031FF;padding-top:3px">Week 3</div>
+                <div style="flex:1;min-width:0">
+                  <div style="font-size:16px;font-weight:600;margin-bottom:5px">Diagnosis</div>
+                  <p style="margin:0;font-size:14px;line-height:1.6;color:rgba(11,12,16,0.58)">Enough data now exists to separate an ads problem from a funnel problem from a sales problem. We say which one it is explicitly, including when the answer isn't the ads.</p>
+                </div>
+              </div>
+              <div style="display:flex;gap:24px;padding:22px 28px;align-items:flex-start;border-top:1px solid rgba(11,12,16,0.09)">
+                <div style="flex:none;width:76px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#0031FF;padding-top:3px">Week 4</div>
+                <div style="flex:1;min-width:0">
+                  <div style="font-size:16px;font-weight:600;margin-bottom:5px">Optimise and scale</div>
+                  <p style="margin:0;font-size:14px;line-height:1.6;color:rgba(11,12,16,0.58)">Scale what's working, cut what isn't, refresh creative if fatigue is showing. Your 30-day review gets booked this week rather than at the end of it.</p>
+                </div>
+              </div>
+              <div style="display:flex;gap:24px;padding:24px 28px;align-items:flex-start;border-top:1px solid rgba(11,12,16,0.09);background:rgba(0,49,255,0.035)">
+                <div style="flex:none;width:76px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#0031FF;padding-top:3px">Day 30</div>
+                <div style="flex:1;min-width:0">
+                  <div style="font-size:17px;font-weight:700;letter-spacing:-0.01em;color:#0031FF;margin-bottom:5px">The 30-day review</div>
+                  <p style="margin:0;font-size:14px;line-height:1.6;color:rgba(11,12,16,0.62)">Where you started, what was built, what the numbers say, and one clear recommendation for what happens next. Page three sets out the options.</p>
+                </div>
+              </div>
+            </div>
+
+            <div style="display:flex;flex-direction:column;gap:20px">
+              <div style="background:#FFFFFF;border:1px solid rgba(11,12,16,0.09);border-radius:4px;padding:26px 26px 28px">
+                <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.13em;text-transform:uppercase;color:rgba(11,12,16,0.42);margin-bottom:18px">The weekly rhythm</div>
+                <div style="display:flex;flex-direction:column;gap:12px">
+                  <div style="display:flex;justify-content:space-between;gap:16px;align-items:baseline">
+                    <span style="font-size:15px;font-weight:500">Numbers pulled</span>
+                    <span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:rgba(11,12,16,0.58)">Monday</span>
+                  </div>
+                  <div style="display:flex;justify-content:space-between;gap:16px;align-items:baseline">
+                    <span style="font-size:15px;font-weight:500">Report and recommendations built</span>
+                    <span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:rgba(11,12,16,0.58)">Tuesday</span>
+                  </div>
+                  <div style="display:flex;justify-content:space-between;gap:16px;align-items:baseline">
+                    <span style="font-size:15px;font-weight:500">Posted to your Slack channel</span>
+                    <span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#0031FF">Wednesday</span>
+                  </div>
+                </div>
+                <p style="margin:18px 0 0;font-size:14px;line-height:1.6;color:rgba(11,12,16,0.58)">Same shape every week. Predictability is the point, so you always know when the next answer arrives.</p>
+              </div>
+
+              <div style="background:#FFFFFF;border:1px solid rgba(11,12,16,0.09);border-radius:4px;padding:26px 26px 28px">
+                <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.13em;text-transform:uppercase;color:rgba(11,12,16,0.42);margin-bottom:18px">What's in every report</div>
+                <p style="margin:0 0 14px;font-size:14px;line-height:1.6;color:rgba(11,12,16,0.58)">The same fixed metric set each week, from both the ad platform and your CRM, so you can read a trend rather than a snapshot.</p>
+                <div style="display:flex;flex-wrap:wrap;gap:8px">
+                  <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.04em;padding:6px 10px;border-radius:2px;background:#F4F5F7;color:rgba(11,12,16,0.7)">Spend</span>
+                  <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.04em;padding:6px 10px;border-radius:2px;background:#F4F5F7;color:rgba(11,12,16,0.7)">CPM</span>
+                  <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.04em;padding:6px 10px;border-radius:2px;background:#F4F5F7;color:rgba(11,12,16,0.7)">CTR</span>
+                  <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.04em;padding:6px 10px;border-radius:2px;background:#F4F5F7;color:rgba(11,12,16,0.7)">Leads</span>
+                  <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.04em;padding:6px 10px;border-radius:2px;background:#F4F5F7;color:rgba(11,12,16,0.7)">Cost per lead</span>
+                  <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.04em;padding:6px 10px;border-radius:2px;background:#F4F5F7;color:rgba(11,12,16,0.7)">Booked calls</span>
+                  <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.04em;padding:6px 10px;border-radius:2px;background:#F4F5F7;color:rgba(11,12,16,0.7)">Show rate</span>
+                  <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.04em;padding:6px 10px;border-radius:2px;background:#F4F5F7;color:rgba(11,12,16,0.7)">Closes</span>
+                  <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.04em;padding:6px 10px;border-radius:2px;background:#F4F5F7;color:rgba(11,12,16,0.7)">Revenue</span>
+                  <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.04em;padding:6px 10px;border-radius:2px;background:#F4F5F7;color:rgba(11,12,16,0.7)">CPA</span>
+                  <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.04em;padding:6px 10px;border-radius:2px;background:#F4F5F7;color:rgba(11,12,16,0.7)">ROAS</span>
+                </div>
+                <p style="margin:16px 0 0;font-size:14px;line-height:1.6;color:rgba(11,12,16,0.58)">Booked calls and revenue come from your CRM, not the ad platform. Closes and revenue need a number from you each week.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2 style="margin:0;font-size:34px;font-weight:700;letter-spacing:-0.03em;line-height:1.1">Support and escalation</h2>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;margin-top:34px">
+            <div style="background:#FFFFFF;border:1px solid rgba(11,12,16,0.09);border-radius:4px;padding:28px 28px 30px">
+              <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.13em;text-transform:uppercase;color:rgba(11,12,16,0.42);margin-bottom:20px">Response times</div>
+              <div style="display:flex;flex-direction:column;gap:16px">
+                <div>
+                  <div style="font-size:15px;font-weight:600;margin-bottom:4px">Something's broken</div>
+                  <p style="margin:0;font-size:14px;line-height:1.6;color:rgba(11,12,16,0.58)">Ads down, funnel not loading, tracking failed. One to two hours.</p>
+                </div>
+                <div>
+                  <div style="font-size:15px;font-weight:600;margin-bottom:4px">Anything standard</div>
+                  <p style="margin:0;font-size:14px;line-height:1.6;color:rgba(11,12,16,0.58)">Questions, tweaks, requests. Four to six working hours.</p>
+                </div>
+                <div>
+                  <div style="font-size:15px;font-weight:600;margin-bottom:4px">You to us</div>
+                  <p style="margin:0;font-size:14px;line-height:1.6;color:rgba(11,12,16,0.58)">Twenty-four hours on anything we send for review.</p>
+                </div>
+              </div>
+              <p style="margin:20px 0 0;padding-top:18px;border-top:1px solid rgba(11,12,16,0.09);font-size:14px;line-height:1.6;color:rgba(11,12,16,0.58)">The team is available Monday to Friday, with limited availability at weekends. Slack support runs for thirty days from completion.</p>
+            </div>
+            <div style="background:#FFFFFF;border:1px solid rgba(11,12,16,0.09);border-radius:4px;padding:28px 28px 30px">
+              <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.13em;text-transform:uppercase;color:rgba(11,12,16,0.42);margin-bottom:20px">Who to tag in Slack</div>
+              <div style="display:flex;flex-direction:column;gap:14px">
+                <div style="display:flex;justify-content:space-between;gap:16px;align-items:baseline">
+                  <span style="font-size:15px;font-weight:500">Account and timelines</span>
+                  <span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:rgba(11,12,16,0.58)">CS Lead</span>
+                </div>
+                <div style="display:flex;justify-content:space-between;gap:16px;align-items:baseline">
+                  <span style="font-size:15px;font-weight:500">Strategy and reports</span>
+                  <span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:rgba(11,12,16,0.58)">Marketing Manager</span>
+                </div>
+                <div style="display:flex;justify-content:space-between;gap:16px;align-items:baseline">
+                  <span style="font-size:15px;font-weight:500">GHL, pages and tracking</span>
+                  <span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:rgba(11,12,16,0.58)">Build</span>
+                </div>
+                <div style="display:flex;justify-content:space-between;gap:16px;align-items:baseline">
+                  <span style="font-size:15px;font-weight:500">Ad account</span>
+                  <span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:rgba(11,12,16,0.58)">Ads</span>
+                </div>
+              </div>
+              <p style="margin:20px 0 0;padding-top:18px;border-top:1px solid rgba(11,12,16,0.09);font-size:14px;line-height:1.6;color:rgba(11,12,16,0.58)">Not sure who it's for? Post it in the channel and we'll route it. Everything happens in Slack, nothing by email.</p>
+            </div>
+          </div>
+        </section>
+
+        <div style="display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap;border-top:1px solid rgba(11,12,16,0.09);padding-top:28px">
+          <button type="button" onClick="{{ goPage.p1 }}" style="font-family:'Archivo',sans-serif;font-size:14px;font-weight:500;padding:13px 20px;border-radius:3px;border:1px solid rgba(11,12,16,0.18);background:transparent;color:#0B0C10;cursor:pointer" style-hover="border-color:#0B0C10">← Back</button>
+          <div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap">
+            <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.13em;text-transform:uppercase;color:rgba(11,12,16,0.5)">Page 2 of 3</div>
+            <button type="button" onClick="{{ goPage.p3 }}" style="font-family:'Archivo',sans-serif;font-size:15px;font-weight:500;padding:15px 26px;border-radius:3px;border:0;background:#0031FF;color:#FFFFFF;cursor:pointer" style-hover="background:#0022BE">What happens next →</button>
+          </div>
+        </div>
+      </div>
+    </sc-if>
+
+    <sc-if value="{{ page3 }}" hint-placeholder-val="{{ false }}">
+      <div style="display:flex;flex-direction:column;gap:76px">
+
+        <section style="border-top:2px solid #0B0C10;padding-top:34px">
+          <h2 style="margin:0;font-size:44px;font-weight:700;letter-spacing:-0.035em;line-height:1.05">Where it goes after four weeks</h2>
+          <p style="margin:18px 0 0;font-size:17px;line-height:1.6;color:rgba(11,12,16,0.62);max-width:60ch">At day thirty we sit down with the case file: where you started, everything that was built, what was recommended, what was actioned and what it produced. That report decides the recommendation, and you'll have it before the call rather than during it.</p>
+          <div style="display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-top:30px;background:#0031FF;color:#FFFFFF;border-radius:4px;padding:22px 26px">
+            <span style="flex:none;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;background:rgba(255,255,255,0.2);padding:7px 11px;border-radius:2px">Book in week 4</span>
+            <span style="flex:1;min-width:260px;font-size:16px;line-height:1.55;font-weight:500">Your 30-day review gets booked a week ahead so it's a scheduled business review, not a diary scramble.</span>
+            <a href="https://api.leadconnectorhq.com/widget/bookings/uo-systems-onboarding7eyqeg" target="_blank" rel="noopener" style="flex:none;font-size:15px;font-weight:500;padding:13px 22px;border-radius:3px;background:#FFFFFF;color:#0031FF;text-decoration:none" style-hover="text-decoration:none">Book the review ↗</a>
+          </div>
+        </section>
+
+        <section>
+          <h2 style="margin:0;font-size:34px;font-weight:700;letter-spacing:-0.03em;line-height:1.1">Your options</h2>
+          <p style="margin:16px 0 40px;font-size:17px;line-height:1.6;color:rgba(11,12,16,0.62);max-width:62ch">Two ways to carry on, depending on whether you keep running your own ads or hand them to us. Tick the one you're interested in and we'll pick it up in Slack. Nothing here is compulsory. If the constraint turns out to be capacity, price point or your sales process rather than marketing, we'll say that instead of selling you a tier.</p>
+
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;align-items:start">
+            <div style="background:#FFFFFF;border:1px solid rgba(11,12,16,0.09);border-radius:4px;padding:28px 26px 26px;display:flex;flex-direction:column">
+              <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.13em;text-transform:uppercase;color:rgba(11,12,16,0.42);margin-bottom:16px">Done with you · you run the ads</div>
+              <h3 style="margin:0 0 6px;font-size:21px;font-weight:700;letter-spacing:-0.02em">UO Beacon</h3>
+              <div style="font-family:'JetBrains Mono',monospace;font-size:15px;font-weight:500;color:#0B0C10;margin-bottom:4px">$1,000 / month</div>
+              <div style="font-family:'JetBrains Mono',monospace;font-size:12px;color:rgba(11,12,16,0.5);margin-bottom:16px">Six-month commitment</div>
+              <p style="margin:0 0 18px;font-size:15px;line-height:1.6;color:rgba(11,12,16,0.6)">For running your own ads and funnel with expert reviews, clear reporting and a monthly call to keep decisions sharp.</p>
+              <div style="display:flex;flex-direction:column;gap:9px">
+                <div style="display:flex;gap:10px;align-items:flex-start">
+                  <span style="flex:none;width:12px;color:#0031FF;font-size:13px;font-weight:700;line-height:1.6">✓</span>
+                  <span style="font-size:14px;line-height:1.6;color:rgba(11,12,16,0.68)">Tracking and reporting on which ads, funnels and pages produce leads and revenue</span>
+                </div>
+                <div style="display:flex;gap:10px;align-items:flex-start">
+                  <span style="flex:none;width:12px;color:#0031FF;font-size:13px;font-weight:700;line-height:1.6">✓</span>
+                  <span style="font-size:14px;line-height:1.6;color:rgba(11,12,16,0.68)">Ad copy reviews before you spend</span>
+                </div>
+                <div style="display:flex;gap:10px;align-items:flex-start">
+                  <span style="flex:none;width:12px;color:#0031FF;font-size:13px;font-weight:700;line-height:1.6">✓</span>
+                  <span style="font-size:14px;line-height:1.6;color:rgba(11,12,16,0.68)">Funnel reviews, click to booking</span>
+                </div>
+                <div style="display:flex;gap:10px;align-items:flex-start">
+                  <span style="flex:none;width:12px;color:#0031FF;font-size:13px;font-weight:700;line-height:1.6">✓</span>
+                  <span style="font-size:14px;line-height:1.6;color:rgba(11,12,16,0.68)">Sales reviews of your calls and follow-up</span>
+                </div>
+                <div style="display:flex;gap:10px;align-items:flex-start">
+                  <span style="flex:none;width:12px;color:#0031FF;font-size:13px;font-weight:700;line-height:1.6">✓</span>
+                  <span style="font-size:14px;line-height:1.6;color:rgba(11,12,16,0.68)">Unlimited AI ad scripts</span>
+                </div>
+                <div style="display:flex;gap:10px;align-items:flex-start">
+                  <span style="flex:none;width:12px;color:#0031FF;font-size:13px;font-weight:700;line-height:1.6">✓</span>
+                  <span style="font-size:14px;line-height:1.6;color:rgba(11,12,16,0.68)">Liam AI, for questions between calls</span>
+                </div>
+                <div style="display:flex;gap:10px;align-items:flex-start">
+                  <span style="flex:none;width:12px;color:#0031FF;font-size:13px;font-weight:700;line-height:1.6">✓</span>
+                  <span style="font-size:14px;line-height:1.6;color:rgba(11,12,16,0.68)">Message the Unorthodox team on ads, funnels, sales and systems</span>
+                </div>
+                <div style="display:flex;gap:10px;align-items:flex-start">
+                  <span style="flex:none;width:12px;color:#0031FF;font-size:13px;font-weight:700;line-height:1.6">✓</span>
+                  <span style="font-size:14px;line-height:1.6;color:rgba(11,12,16,0.68)">Monthly check-in call</span>
+                </div>
+                <div style="display:flex;gap:10px;align-items:flex-start">
+                  <span style="flex:none;width:12px;color:#0031FF;font-size:13px;font-weight:700;line-height:1.6">✓</span>
+                  <span style="font-size:14px;line-height:1.6;color:rgba(11,12,16,0.68)">All software costs included</span>
+                </div>
+                <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.13em;text-transform:uppercase;color:rgba(11,12,16,0.42);margin:20px 0 12px">Not included</div>
+                <div style="display:flex;gap:10px;align-items:flex-start">
+                  <span style="flex:none;width:12px;color:rgba(11,12,16,0.28);font-size:13px;font-weight:700;line-height:1.6">✕</span>
+                  <span style="font-size:14px;line-height:1.6;color:rgba(11,12,16,0.4)">Day-to-day management of your ads and funnel</span>
+                </div>
+              </div>
+              <div style="padding-top:22px">
+                <button type="button" onClick="{{ pick.beacon }}" style="{{ pickRow.beacon }}">
+                  <span style="{{ pickBox.beacon }}"><sc-if value="{{ sel.beacon }}" hint-placeholder-val="{{ false }}"><span style="color:#FFFFFF;font-size:12px;font-weight:700;line-height:1">✓</span></sc-if></span>
+                  <span style="flex:1;font-size:14px;font-weight:500;text-align:left">I’m interested in this</span>
+                </button>
+                <a href="https://buy.stripe.com/9B614pdth6bXbU0fNc9sl1n" target="_blank" rel="noopener" style="display:block;margin-top:10px;text-align:center;font-size:14px;font-weight:500;padding:13px 18px;border-radius:3px;text-decoration:none;border:1px solid rgba(11,12,16,0.18);color:#0B0C10" style-hover="text-decoration:none">Pay now ↗</a>
+                <a href="https://workwithunorthodox.digital/beacon" target="_blank" rel="noopener" style="display:block;margin-top:12px;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px">Full details ↗</a>
+              </div>
+            </div>
+            <div style="background:#FFFFFF;border:1px solid rgba(11,12,16,0.09);border-radius:4px;padding:28px 26px 26px;display:flex;flex-direction:column">
+              <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.13em;text-transform:uppercase;color:#0031FF;margin-bottom:16px">Done for you · we run the ads</div>
+              <h3 style="margin:0 0 6px;font-size:21px;font-weight:700;letter-spacing:-0.02em">UO Fuel</h3>
+              <div style="font-family:'JetBrains Mono',monospace;font-size:15px;font-weight:500;color:#0B0C10;margin-bottom:4px">$3,000 / month</div>
+              <div style="font-family:'JetBrains Mono',monospace;font-size:12px;color:rgba(11,12,16,0.5);margin-bottom:16px">Six-month commitment</div>
+              <p style="margin:0 0 18px;font-size:15px;line-height:1.6;color:rgba(11,12,16,0.6)">For having the team run your ads while you stay involved, learning ads, creative and funnels as we go, with sales coaching alongside.</p>
+              <div style="display:flex;flex-direction:column;gap:9px">
+                <div style="display:flex;gap:10px;align-items:flex-start">
+                  <span style="flex:none;width:12px;color:#0031FF;font-size:13px;font-weight:700;line-height:1.6">✓</span>
+                  <span style="font-size:14px;line-height:1.6;color:rgba(11,12,16,0.68)">Full ad management: strategy, campaign builds, testing and optimisation</span>
+                </div>
+                <div style="display:flex;gap:10px;align-items:flex-start">
+                  <span style="flex:none;width:12px;color:#0031FF;font-size:13px;font-weight:700;line-height:1.6">✓</span>
+                  <span style="font-size:14px;line-height:1.6;color:rgba(11,12,16,0.68)">Creative direction on angles, hooks and scripts</span>
+                </div>
+                <div style="display:flex;gap:10px;align-items:flex-start">
+                  <span style="flex:none;width:12px;color:#0031FF;font-size:13px;font-weight:700;line-height:1.6">✓</span>
+                  <span style="font-size:14px;line-height:1.6;color:rgba(11,12,16,0.68)">Ongoing sales coaching on calls, follow-up and closing</span>
+                </div>
+                <div style="display:flex;gap:10px;align-items:flex-start">
+                  <span style="flex:none;width:12px;color:#0031FF;font-size:13px;font-weight:700;line-height:1.6">✓</span>
+                  <span style="font-size:14px;line-height:1.6;color:rgba(11,12,16,0.68)">Monthly 1-on-1 with the team</span>
+                </div>
+                <div style="display:flex;gap:10px;align-items:flex-start">
+                  <span style="flex:none;width:12px;color:#0031FF;font-size:13px;font-weight:700;line-height:1.6">✓</span>
+                  <span style="font-size:14px;line-height:1.6;color:rgba(11,12,16,0.68)">Monthly strategy call with Liam</span>
+                </div>
+                <div style="display:flex;gap:10px;align-items:flex-start">
+                  <span style="flex:none;width:12px;color:#0031FF;font-size:13px;font-weight:700;line-height:1.6">✓</span>
+                  <span style="font-size:14px;line-height:1.6;color:rgba(11,12,16,0.68)">Funnel reviews, click to booking</span>
+                </div>
+                <div style="display:flex;gap:10px;align-items:flex-start">
+                  <span style="flex:none;width:12px;color:#0031FF;font-size:13px;font-weight:700;line-height:1.6">✓</span>
+                  <span style="font-size:14px;line-height:1.6;color:rgba(11,12,16,0.68)">Monthly tracking and reporting on spend, leads and revenue</span>
+                </div>
+                <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.13em;text-transform:uppercase;color:rgba(11,12,16,0.42);margin:20px 0 12px">Not included</div>
+                <div style="display:flex;gap:10px;align-items:flex-start">
+                  <span style="flex:none;width:12px;color:rgba(11,12,16,0.28);font-size:13px;font-weight:700;line-height:1.6">✕</span>
+                  <span style="font-size:14px;line-height:1.6;color:rgba(11,12,16,0.4)">A performance guarantee</span>
+                </div>
+                <div style="display:flex;gap:10px;align-items:flex-start">
+                  <span style="flex:none;width:12px;color:rgba(11,12,16,0.28);font-size:13px;font-weight:700;line-height:1.6">✕</span>
+                  <span style="font-size:14px;line-height:1.6;color:rgba(11,12,16,0.4)">Your ad spend, paid directly to the platform</span>
+                </div>
+              </div>
+              <div style="padding-top:22px">
+                <button type="button" onClick="{{ pick.fuel }}" style="{{ pickRow.fuel }}">
+                  <span style="{{ pickBox.fuel }}"><sc-if value="{{ sel.fuel }}" hint-placeholder-val="{{ false }}"><span style="color:#FFFFFF;font-size:12px;font-weight:700;line-height:1">✓</span></sc-if></span>
+                  <span style="flex:1;font-size:14px;font-weight:500;text-align:left">I’m interested in this</span>
+                </button>
+                <a href="https://buy.stripe.com/eVqaEZ88XdEpcY4cB09sl1o" target="_blank" rel="noopener" style="display:block;margin-top:10px;text-align:center;font-size:14px;font-weight:500;padding:13px 18px;border-radius:3px;text-decoration:none;background:#0031FF;color:#FFFFFF" style-hover="text-decoration:none">Pay now ↗</a>
+                <a href="https://workwithunorthodox.digital/fuel" target="_blank" rel="noopener" style="display:block;margin-top:12px;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px">Full details ↗</a>
+              </div>
+            </div>
+          </div>
+
+          <sc-if value="{{ interestSome }}" hint-placeholder-val="{{ false }}">
+            <div style="display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-top:20px;background:#0031FF;color:#FFFFFF;border-radius:4px;padding:20px 26px">
+              <span style="flex:none;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;background:rgba(255,255,255,0.2);padding:7px 11px;border-radius:2px">Noted</span>
+              <span style="flex:1;min-width:260px;font-size:16px;line-height:1.55;font-weight:500">You’ve marked {{ interestLabel }}. Post it in your Slack channel and we’ll set it up, or start it yourself with the link on the card.</span>
+            </div>
+          </sc-if>
+
+          <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.13em;text-transform:uppercase;color:rgba(11,12,16,0.5);border-bottom:1px solid rgba(11,12,16,0.16);padding-bottom:13px;margin:56px 0 22px">If you’re not carrying on</div>
+          <p style="margin:0 0 24px;font-size:17px;line-height:1.6;color:rgba(11,12,16,0.62);max-width:62ch">If neither is right for you, nothing gets torn down. Your funnel, GHL account and offer stay switched on for $97 a month so the system is still there whenever you come back to it.</p>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px">
+            <div style="background:#FFFFFF;border:1px solid rgba(11,12,16,0.09);border-radius:4px;padding:24px 24px 26px">
+              <div style="display:flex;justify-content:space-between;gap:12px;align-items:baseline;margin-bottom:8px">
+                <span style="font-size:16px;font-weight:600">Hosting</span>
+                <span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#0031FF">$97 / mo</span>
+              </div>
+              <p style="margin:0;font-size:14px;line-height:1.6;color:rgba(11,12,16,0.58)">Keeps your funnel, GHL account and offer live so nothing gets torn down. No management, no reporting, nothing deleted.</p>
+            </div>
+            <div style="background:#FFFFFF;border:1px solid rgba(11,12,16,0.09);border-radius:4px;padding:24px 24px 26px">
+              <div style="display:flex;justify-content:space-between;gap:12px;align-items:baseline;margin-bottom:8px">
+                <span style="font-size:16px;font-weight:600">One-off creative</span>
+                <span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#0031FF">From $297</span>
+              </div>
+              <p style="margin:0;font-size:14px;line-height:1.6;color:rgba(11,12,16,0.58)">Ten statics at $297, or fifteen ad creatives at $397. Ordered as you need them, no commitment either way.</p>
+            </div>
+            <div style="background:#FFFFFF;border:1px solid rgba(11,12,16,0.09);border-radius:4px;padding:24px 24px 26px">
+              <div style="display:flex;justify-content:space-between;gap:12px;align-items:baseline;margin-bottom:8px">
+                <span style="font-size:16px;font-weight:600">Handover</span>
+                <span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:rgba(11,12,16,0.5)">Included</span>
+              </div>
+              <p style="margin:0;font-size:14px;line-height:1.6;color:rgba(11,12,16,0.58)">Yours at the end of the four weeks whichever way you go: an account review, plus AI creative tool access and training.</p>
+            </div>
+          </div>
+
+          <div style="background:#FFFFFF;border:1px solid rgba(11,12,16,0.09);border-radius:4px;padding:26px 28px 28px;margin-top:20px">
+            <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.13em;text-transform:uppercase;color:rgba(11,12,16,0.42);margin-bottom:16px">Read before you join</div>
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px">
+              <p style="margin:0;font-size:14px;line-height:1.65;color:rgba(11,12,16,0.62)"><strong style="font-weight:600;color:#0B0C10">Commitment.</strong> Both are a six-month commitment paid monthly. Dropping out early revokes access to the rest of your Unorthodox education material.</p>
+              <p style="margin:0;font-size:14px;line-height:1.65;color:rgba(11,12,16,0.62)"><strong style="font-weight:600;color:#0B0C10">No guarantees.</strong> We make no income guarantees or earnings claims. You’re paying for access to information, our time and support.</p>
+              <p style="margin:0;font-size:14px;line-height:1.65;color:rgba(11,12,16,0.62)"><strong style="font-weight:600;color:#0B0C10">Ad spend.</strong> Paid directly by you to the platform, never through us.</p>
+            </div>
+          </div>
+
+        </section>
+
+        <div style="display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap;border-top:1px solid rgba(11,12,16,0.09);padding-top:28px">
+          <button type="button" onClick="{{ goPage.p2 }}" style="font-family:'Archivo',sans-serif;font-size:14px;font-weight:500;padding:13px 20px;border-radius:3px;border:1px solid rgba(11,12,16,0.18);background:transparent;color:#0B0C10;cursor:pointer" style-hover="border-color:#0B0C10">← Back</button>
+          <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.13em;text-transform:uppercase;color:rgba(11,12,16,0.5)">Page 3 of 3</div>
+        </div>
+      </div>
+    </sc-if>
+  </main>
+
+  <footer style="background:#0B0C10;color:rgba(255,255,255,0.5);margin-top:40px;padding:34px 0">
+    <div style="width:100%;max-width:940px;margin:0 auto;padding:0 32px;display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap">
+      <img src="assets/uo-logo.png" alt="Unorthodox" style="height:15px;width:auto;display:block;opacity:0.7">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.13em;text-transform:uppercase">Everything happens in your Slack channel</div>
+    </div>
+  </footer>
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;path&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;We run the ads&quot;,&quot;Client runs the ads&quot;],&quot;default&quot;:&quot;We run the ads&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Launch path&quot;}}">
+const KEY = 'uo-launch-seanjohnson-v1';
+const IDS = ['a1','a2','a3','a4','a5','a6','a7'];
+const TIDS = ['t1','t2','t3','t6','t7','t4','t5'];
+
+class Component extends DCLogic {
+  state = { page: 1, done: {}, interest: null, calls: [''], copied: false };
+
+  stateUrl() {
+    const parts = location.pathname.split('/').filter(Boolean);
+    let slug = parts[parts.length - 1] || '';
+    if (/\.html?$/i.test(slug)) slug = parts[parts.length - 2] || '';
+    return '/api/state/launch-' + (slug || KEY);
+  }
+
+  apply(saved, withPage) {
+    if (!saved || typeof saved !== 'object') return;
+    const next = { done: saved.done || {}, page: saved.page || 1, interest: saved.interest || null, calls: (Array.isArray(saved.calls) && saved.calls.length) ? saved.calls : [''] };
+    if (!withPage) delete next.page;
+    this.setState(next);
+  }
+
+  componentDidMount() {
+    let saved = null;
+    try { const raw = localStorage.getItem(KEY); if (raw) saved = JSON.parse(raw); } catch (e) {}
+    this.apply(saved, true);
+    this.syncDown(saved);
+    this.syncTimer = setInterval(() => this.syncDown(), 15000);
+  }
+
+  syncDown(local) {
+    fetch(this.stateUrl(), { cache: 'no-store' })
+      .then(r => (r.ok ? r.json() : (r.status === 404 ? {} : null)))
+      .then(remote => {
+        if (!remote || typeof remote !== 'object' || this.pending) return;
+        const has = o => !!o && (Object.keys(o.done || {}).length > 0 || !!o.interest || (o.calls || []).some(c => c && c.trim()));
+        if (!has(remote) && has(local)) { this.pushRemote(local); return; }
+        if (has(remote)) this.apply(remote, false);
+      })
+      .catch(() => {});
+  }
+
+  pushRemote(next) {
+    this.pending = true;
+    fetch(this.stateUrl(), { method: 'PUT', headers: { 'content-type': 'application/json' }, body: JSON.stringify(next) })
+      .catch(() => {})
+      .then(() => { this.pending = false; });
+  }
+
+  persist(next) {
+    try { localStorage.setItem(KEY, JSON.stringify(next)); } catch (e) {}
+    this.pending = true;
+    clearTimeout(this.pushTimer);
+    this.pushTimer = setTimeout(() => this.pushRemote(next), 400);
+  }
+
+  save() {
+    this.persist({ done: this.state.done, page: this.state.page, interest: this.state.interest, calls: this.state.calls });
+  }
+
+  go(n) {
+    this.setState({ page: n }, () => {
+      this.save();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+
+  flip(id) {
+    this.setState(s => {
+      const done = Object.assign({}, s.done);
+      done[id] = !done[id];
+      return { done };
+    }, () => this.save());
+  }
+
+  setCall(i, v) {
+    this.setState(s => { const calls = s.calls.slice(); calls[i] = v; return { calls }; }, () => this.save());
+  }
+
+  removeCall(i) {
+    this.setState(s => { const calls = s.calls.filter((_, j) => j !== i); return { calls: calls.length ? calls : [''] }; }, () => this.save());
+  }
+
+  copyCalls() {
+    const text = this.state.calls.map(c => c.trim()).filter(Boolean).join('\n');
+    if (!text) return;
+    const done = () => { this.setState({ copied: true }); clearTimeout(this._ct); this._ct = setTimeout(() => this.setState({ copied: false }), 1800); };
+    try {
+      navigator.clipboard.writeText(text).then(done, () => { this.fallbackCopy(text); done(); });
+    } catch (e) { this.fallbackCopy(text); done(); }
+  }
+
+  fallbackCopy(text) {
+    const t = document.createElement('textarea');
+    t.value = text; t.style.position = 'fixed'; t.style.opacity = '0';
+    document.body.appendChild(t); t.select();
+    try { document.execCommand('copy'); } catch (e) {}
+    document.body.removeChild(t);
+  }
+
+  componentWillUnmount() { clearTimeout(this._ct); clearInterval(this.syncTimer); clearTimeout(this.pushTimer); }
+
+  choose(key) {
+    this.setState(s => ({ interest: s.interest === key ? null : key }), () => this.save());
+  }
+
+  tabStyle(n) {
+    const on = this.state.page === n;
+    return 'font-family:\'JetBrains Mono\',monospace;font-size:12px;font-weight:500;width:30px;height:30px;border-radius:3px;cursor:pointer;border:1px solid ' +
+      (on ? '#0031FF' : 'rgba(11,12,16,0.16)') +
+      ';background:' + (on ? '#0031FF' : 'transparent') +
+      ';color:' + (on ? '#FFFFFF' : 'rgba(11,12,16,0.55)');
+  }
+
+  renderVals() {
+    const managed = (this.props.path ?? 'We run the ads') === 'We run the ads';
+    const count = IDS.filter(id => this.state.done[id]).length;
+    const pct = Math.round((count / IDS.length) * 100);
+
+    const goPage = { p1: () => this.go(1), p2: () => this.go(2), p3: () => this.go(3) };
+    const toggle = {}, box = {}, row = {}, done = {};
+    IDS.forEach(id => {
+      const on = !!this.state.done[id];
+      toggle[id] = () => this.flip(id);
+      done[id] = on;
+      box[id] = 'flex:none;width:22px;height:22px;border-radius:3px;margin-top:1px;display:flex;align-items:center;justify-content:center;border:1px solid ' +
+        (on ? '#0031FF' : 'rgba(11,12,16,0.22)') + ';background:' + (on ? '#0031FF' : '#FFFFFF');
+      row[id] = 'display:flex;gap:16px;align-items:flex-start;width:100%;text-align:left;cursor:pointer;font-family:\'Archivo\',sans-serif;padding:20px 26px;border:0;border-top:1px solid rgba(11,12,16,0.09);background:' +
+        (on ? 'rgba(0,49,255,0.028)' : '#FFFFFF');
+    });
+
+    const TIERS = {
+      beacon: 'UO Beacon',
+      fuel: 'UO Fuel'
+    };
+    const pick = {}, sel = {}, pickBox = {}, pickRow = {};
+    Object.keys(TIERS).forEach(key => {
+      const on = this.state.interest === key;
+      pick[key] = () => this.choose(key);
+      sel[key] = on;
+      pickBox[key] = 'flex:none;width:20px;height:20px;border-radius:3px;display:flex;align-items:center;justify-content:center;border:1px solid ' +
+        (on ? '#0031FF' : 'rgba(11,12,16,0.24)') + ';background:' + (on ? '#0031FF' : '#FFFFFF');
+      pickRow[key] = 'display:flex;gap:12px;align-items:center;width:100%;cursor:pointer;font-family:\'Archivo\',sans-serif;padding:13px 14px;border-radius:3px;border:1px solid ' +
+        (on ? '#0031FF' : 'rgba(11,12,16,0.14)') + ';background:' + (on ? 'rgba(0,49,255,0.045)' : '#FBFBFC') +
+        ';color:' + (on ? '#0031FF' : '#0B0C10');
+    });
+
+    const tbox = {}, trow = {};
+    TIDS.forEach(id => {
+      const on = !!this.state.done[id];
+      toggle[id] = () => this.flip(id);
+      done[id] = on;
+      tbox[id] = 'flex:none;width:22px;height:22px;padding:0;margin-top:1px;border-radius:3px;cursor:pointer;display:flex;align-items:center;justify-content:center;border:1px solid ' +
+        (on ? '#0031FF' : 'rgba(11,12,16,0.22)') + ';background:' + (on ? '#0031FF' : '#FFFFFF');
+      trow[id] = 'display:flex;gap:16px;align-items:flex-start;padding:20px 26px;border-top:1px solid rgba(11,12,16,0.09);background:' +
+        (on ? 'rgba(0,49,255,0.028)' : '#FFFFFF');
+    });
+    const watched = TIDS.filter(id => this.state.done[id]).length;
+
+    const recOn = !!this.state.done.rec;
+    toggle.rec = () => this.flip('rec');
+    done.rec = recOn;
+    const recBox = 'flex:none;width:22px;height:22px;border-radius:3px;margin-top:1px;display:flex;align-items:center;justify-content:center;border:1px solid ' +
+      (recOn ? '#0031FF' : 'rgba(11,12,16,0.22)') + ';background:' + (recOn ? '#0031FF' : '#FFFFFF');
+    const recRow = 'display:flex;gap:16px;align-items:flex-start;width:100%;text-align:left;cursor:pointer;font-family:\'Archivo\',sans-serif;padding:20px 26px;border:0;background:' +
+      (recOn ? 'rgba(0,49,255,0.028)' : '#FFFFFF');
+    const calls = this.state.calls.map((url, i) => ({
+      url,
+      onChange: e => this.setCall(i, e.target.value),
+      onRemove: () => this.removeCall(i)
+    }));
+    const filled = this.state.calls.filter(c => c.trim()).length;
+
+    return {
+      tbox, trow,
+      recBox, recRow, calls,
+      addCall: () => this.setState(s => ({ calls: s.calls.concat('') }), () => this.save()),
+      copyCalls: () => this.copyCalls(),
+      copyLabel: this.state.copied ? 'Copied ✓' : (filled > 1 ? 'Copy all ' + filled + ' links' : 'Copy links'),
+      trainingLabel: watched + '/' + TIDS.length + ' watched',
+      pick, sel, pickBox, pickRow,
+      interestSome: !!this.state.interest,
+      interestLabel: TIERS[this.state.interest] || '',
+      page1: this.state.page === 1,
+      page2: this.state.page === 2,
+      page3: this.state.page === 3,
+      managed, selfRun: !managed,
+      goPage, toggle, box, row, done,
+      progressLabel: count + '/' + IDS.length + ' done',
+      barStyle: 'height:100%;width:' + pct + '%;background:#0031FF;border-radius:99px;transition:width 220ms ease',
+      tab: { t1: this.tabStyle(1), t2: this.tabStyle(2), t3: this.tabStyle(3) }
+    };
+  }
+}
+
+</script>
+</body>
+</html>
